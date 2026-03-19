@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fragrance Fantasy</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #111;
+}
+
+header {
+    background: #000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    width: 260px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.price {
+    font-size: 22px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.button:hover {
+    opacity: 0.8;
+}
+
+.out {
+    background: gray;
+    cursor: not-allowed;
+}
+
+.badge {
+    display: inline-block;
+    background: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+FRAGRANCE FANTASY
+</header>
+
+<section class="hero">
+<h1>Luxury Scents, Affordable Prices</h1>
+<p>High-quality fragrances starting at just $8.50</p>
+</section>
+
+<section class="products">
+
+<div class="card">
+    <h2>10ml Bottle</h2>
+    <p>Perfect for everyday use</p>
+    <div class="price">$8.50</div>
+    <button class="button">Buy Now</button>
+</div>
+
+<div class="card">
+    <div class="badge">SOLD OUT</div>
+    <h2>30ml Bottle</h2>
+    <p>Best value size</p>
+    <div class="price">$25.00</div>
+    <button class="button out">Out of Stock</button>
+</div>
+
+</section>
+
+<footer>
+© 2026 Fragrance Fantasy. All rights reserved.
+</footer>
+
+</body>
+</html>
